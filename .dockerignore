@@ -1,0 +1,14 @@
+# O build só precisa de go.mod, cmd/ e internal/. O resto fica de fora para
+# o contexto do build ser pequeno e nada local (como o .env) entrar na imagem.
+.env
+.env.example
+.git/
+.gitignore
+.vscode/
+.idea/
+img/
+README.md
+vscode-chat-models.json*
+docker-compose.yaml
+Makefile
+bin/

@@ -1,0 +1,14 @@
+services:
+  andes:
+    build: .
+    image: andes:local
+    container_name: andes
+    # Usa a rede do próprio PC: o Ollama local fica em localhost:11434 para o
+    # Andes, igual para qualquer programa seu. Sem mapear portas, sem firewall
+    # entre Docker e PC, sem precisar o Ollama escutar em 0.0.0.0.
+    network_mode: host
+    # Toda a configuração vem do .env (obrigatório; veja o .env.example).
+    env_file:
+      - .env
+    restart: unless-stopped
+    stop_grace_period: ${SHUTDOWN_TIMEOUT}

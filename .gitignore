@@ -1,0 +1,27 @@
+# Configuração local (cada um cria a sua: cp .env.example .env)
+.env
+
+# Gerado por `make models` a partir dos modelos instalados em cada máquina
+vscode-chat-models.json
+vscode-chat-models.json.tmp
+
+# Binários e builds
+/andes
+/bin/
+/dist/
+*.exe
+*.test
+
+# Testes e cobertura
+*.out
+coverage.*
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
