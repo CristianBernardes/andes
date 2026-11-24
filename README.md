@@ -29,9 +29,11 @@ make models    # gera o vscode-chat-models.json com os modelos instalados
 2. Recarregue o VSCode (`Ctrl+Shift+P` → *Recarregar Janela*).
 3. Escolha um modelo do Ollama no seletor do chat.
 
-O Andes usa a rede do seu PC (`network_mode: host`): para ele, o Ollama local está em
-`localhost:11434`, como para qualquer programa seu. Se não responder ali, o Andes tenta os
-endereços de `OLLAMA_DISCOVERY_URLS`, e o log mostra `ollama encontrado url=...`.
+O Andes publica a porta `PROXY_PORT` (11436) para este PC e para a rede: de outra máquina,
+use `http://IP-DESTE-PC:11436` na `url` do VSCode. Ele alcança o Ollama local pelo gateway
+da rede do Docker, `172.17.0.1` (o Ollama precisa escutar em `0.0.0.0`; veja o `.env`). Se
+não responder ali, tenta os endereços de `OLLAMA_DISCOVERY_URLS`, e o log mostra
+`ollama encontrado url=...`.
 
 Instalou ou removeu um modelo (`ollama pull ...`, `ollama rm ...`)? O Andes percebe sozinho
 em até 30 segundos. Rode `make models` de novo para atualizar o VSCode.
