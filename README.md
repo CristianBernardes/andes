@@ -152,3 +152,14 @@ msg=ok model=qwen3:8b dur=206ms in=144 out=98 finish=tool_calls tools=1 num_ctx=
   você não perdeu nada.
 - `desistindo`: falha definitiva; o motivo apareceu no chat.
 - `modelo recusou o parâmetro think`: o Andes se adaptou ao modelo e vai lembrar disso.
+
+---
+
+## Licença
+
+Copyright (C) 2026 Cristian Anderson Oliveira Bernardes
+
+O Andes é software livre, distribuído sob a [GNU Affero General Public License v3.0](LICENSE)
+(AGPL-3.0). Você pode usar, estudar, modificar e redistribuir o código. Se oferecer uma versão
+modificada como serviço pela rede, precisa disponibilizar o código-fonte dessa versão aos
+usuários, sob a mesma licença.
